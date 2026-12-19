@@ -662,12 +662,13 @@ body[data-view="result"] .site-header {
 }
 
 .orbit__line--ellipse {
-  stroke-dasharray: 1 7;
-  opacity: 0.4;
+  stroke: var(--accent);
+  stroke-dasharray: 2 7;
+  opacity: 0.68;
 }
 
 .orbit__line--inner {
-  stroke-opacity: 0.35;
+  stroke-opacity: 0.55;
 }
 
 .orbit__spark {

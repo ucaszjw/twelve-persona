@@ -147,11 +147,11 @@ function buildOrbit() {
       <circle class="orbit__line orbit__line--dashed" cx="320" cy="320" r="205"></circle>
       <ellipse class="orbit__line orbit__line--ellipse" cx="320" cy="320" rx="300" ry="130" transform="rotate(-27 320 320)"></ellipse>
       <ellipse class="orbit__line orbit__line--ellipse" cx="320" cy="320" rx="300" ry="130" transform="rotate(37 320 320)"></ellipse>
-      <circle class="orbit__line orbit__line--inner" cx="320" cy="320" r="98"></circle>
-      <circle class="orbit__spark" cx="86" cy="154" r="2.5"></circle>
-      <circle class="orbit__spark" cx="552" cy="482" r="2"></circle>
-      <circle class="orbit__spark" cx="518" cy="98" r="1.8"></circle>
-      <circle class="orbit__spark" cx="102" cy="520" r="1.5"></circle>
+      <circle class="orbit__line orbit__line--inner" cx="320" cy="320" r="118"></circle>
+      <circle class="orbit__spark" cx="86" cy="154" r="4.2"></circle>
+      <circle class="orbit__spark" cx="552" cy="482" r="3.3"></circle>
+      <circle class="orbit__spark" cx="518" cy="98" r="2.7"></circle>
+      <circle class="orbit__spark" cx="102" cy="520" r="2.1"></circle>
     </svg>
     <div class="orbit__core" aria-hidden="true">
       <span class="orbit__core-num">12</span>
