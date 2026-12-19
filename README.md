@@ -64,7 +64,8 @@ npm run check        # node --check 全部脚本
 npm run test:e2e     # 完整浏览器流程（需要本机 Chrome；可设 CHROME_PATH 指定路径）
 ```
 
-`npm test` 共 10 项，覆盖 12 系文案、24 题与主系平衡、加权分、最大余数法、排序、随机结果不变量、分享码往返与拒绝非法输入。
+可用 `E2E_BASE=https://ucaszjw.github.io/twelve-persona/ npm run test:e2e` 对已部署站点跑同一套流程。  
+`npm test` 共 10 项，覆盖 12 系文案、24 题与主系平衡、加权分、最大余数法、排序、随机结果不变量、分享码往返与拒绝非法输入。  
 E2E 脚本在桌面 1440 与移动 390 视口跑完首页 → 图鉴/说明弹窗 → 作答/回退/刷新/章节跳转 → 24 题 → 结果 → 复制/下载/分享 → 空白/无效分享 → 重开与键盘操作，并把截图写到被 gitignore 的 `.shots/`。
 开发时另用 axe-core 对主要页面做过 WCAG A / AA 自动检查，并扫描了 320–1920px 的横向溢出；两项目前均无问题。
 

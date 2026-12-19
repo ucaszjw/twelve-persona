@@ -5,7 +5,7 @@ import path from 'node:path';
 import { QUESTIONS } from '../data.js';
 import { scoreAnswers, encodeAnswers } from '../scoring.js';
 
-const BASE = 'http://127.0.0.1:4173/';
+const BASE = (process.env.E2E_BASE || 'http://127.0.0.1:4173/').replace(/\/?$/, '/');
 const OUT = path.resolve('.shots');
 fs.mkdirSync(OUT, { recursive: true });
 const log = (...a) => console.log('•', ...a);
@@ -33,7 +33,7 @@ const hook = (page) => {
 };
 
 const context = await browser.newContext({ viewport: { width: 1440, height: 1000 }, deviceScaleFactor: 1 });
-await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: BASE.slice(0, -1) });
+await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(BASE).origin });
 const page = await context.newPage();
 hook(page);
 
@@ -199,10 +199,10 @@ await shareContext.close();
 const emptyContext = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
 const emptyPage = await emptyContext.newPage();
 hook(emptyPage);
-await emptyPage.goto('http://127.0.0.1:4173/?r=zzzz#result', { waitUntil: 'networkidle' });
+await emptyPage.goto(`${BASE}?r=zzzz#result`, { waitUntil: 'networkidle' });
 assert.match(await emptyPage.locator('#result').innerText(), /分享链接不完整/);
 assert.match(await emptyPage.locator('#toast').innerText(), /分享链接不完整/);
-await emptyPage.goto('http://127.0.0.1:4173/#result', { waitUntil: 'networkidle' });
+await emptyPage.goto(`${BASE}#result`, { waitUntil: 'networkidle' });
 assert.match(await emptyPage.locator('#result').innerText(), /星图还没亮起/);
 log('empty + invalid share result pages OK');
 await emptyContext.close();
