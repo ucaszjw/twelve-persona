@@ -1,0 +1,16 @@
+{
+  "name": "twelve-persona",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "十二系情感人设测试 —— 24 个亲密关系瞬间，12 种情感引力。",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --directory .",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "check": "node --check data.js && node --check scoring.js && node --check chart.js && node --check glyphs.js && node --check poster.js && node --check app.js && node --check tests/e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

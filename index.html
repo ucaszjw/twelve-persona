@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>十二系情感人设测试 · 24 个瞬间，12 种情感引力</title>
+  <meta name="description" content="24 道原创情景题，测出你在亲密关系里的主系与辅系。12 种情感引力，一份完整的光谱与解读。">
+  <meta name="theme-color" content="#F4EFE4">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="十二系情感人设测试">
+  <meta property="og:title" content="你在爱里，是哪一系？｜十二系情感人设测试">
+  <meta property="og:description" content="24 个亲密关系瞬间，12 种情感引力。做完这组原创情景题，看看你的主系、辅系和完整情感光谱。">
+  <meta property="og:url" content="https://ucaszjw.github.io/twelve-persona/">
+  <meta property="og:image" content="https://ucaszjw.github.io/twelve-persona/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ucaszjw.github.io/twelve-persona/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body data-view="home">
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="grain" aria-hidden="true"></div>
+  <noscript>
+    <div class="noscript">这个测试需要启用 JavaScript 才能作答。请开启后刷新页面。</div>
+  </noscript>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#home" aria-label="十二系情感人设测试 · 回到首页">
+      <span class="brand__mark" aria-hidden="true">十二</span>
+      <span class="brand__text">
+        <span class="brand__title">十二系情感人设测试</span>
+        <span class="brand__sub">TWELVE EMOTIONAL ARCHETYPES</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <button class="nav-link" type="button" data-jump="atlas">十二系图鉴</button>
+      <button class="nav-link" type="button" data-jump="method">测试说明</button>
+      <a class="nav-cta" id="nav-cta" href="#quiz" data-home-cta>
+        <span class="cta-label">开始测试</span><span aria-hidden="true">→</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ─────────────────────────── 首页 ─────────────────────────── -->
+    <section class="view view-home" id="home" data-view="home" aria-labelledby="home-title">
+      <div class="container hero">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>TWELVE EMOTIONAL ARCHETYPES · 独立重制版</p>
+          <h1 class="hero__title" id="home-title">你在爱里，<br><span class="hero__title-accent">是哪一系？</span></h1>
+          <p class="hero__lede">24 个亲密关系瞬间，12 种情感引力。别急着给自己贴标签——先看看，在靠近、相处、暗流与远方里，你的心反复回到哪里。</p>
+          <div class="hero__actions">
+            <a class="button button--ink" id="hero-cta" href="#quiz" data-home-cta>
+              <span class="cta-label">开始测试</span><span class="button__arrow" aria-hidden="true">→</span>
+            </a>
+            <button class="text-link" type="button" data-jump="atlas">
+              <span>先翻阅十二系图鉴</span><span aria-hidden="true">↓</span>
+            </button>
+          </div>
+          <p class="hero__resume" id="hero-resume" hidden></p>
+          <ul class="hero__meta" aria-label="测试信息">
+            <li><strong>24</strong><span>道原创情景题</span></li>
+            <li><strong>≈4</strong><span>分钟完成</span></li>
+            <li><strong>0</strong><span>答案离开浏览器</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__figure">
+          <div class="hero__figure-head"><span>THE ORBIT OF LOVE</span><span>12 / 12</span></div>
+          <div class="orbit" id="hero-orbit"></div>
+          <p class="orbit-readout" id="orbit-readout" aria-live="polite">点选任意一颗星，翻开这一系的说明书。</p>
+        </div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track" id="home-ticker"></div>
+      </div>
+
+      <section class="home-intro" id="about-quiz" aria-labelledby="intro-title">
+        <div class="container intro-grid">
+          <div class="intro-grid__lead">
+            <p class="eyebrow">BEFORE YOU BEGIN / 开始之前</p>
+            <h2 class="display-title" id="intro-title">你不是一个标签。<br><em>你只是有一种，<br>反复回到的引力。</em></h2>
+            <p class="intro-grid__note">这套测试把「你在爱里怎么想、怎么靠近、怎么退让」拆成 24 个具体瞬间。你的结果有两层：主导你的那一系，和常伴你左右的第二股力量。</p>
+          </div>
+          <div class="intro-points">
+            <article class="intro-point">
+              <span class="intro-point__no">01</span>
+              <div><h3>不问「你是哪种人」，只问「你会怎么做」</h3><p>凭第一反应选就好。没有理想答案，也不必揣测那个看起来更讨喜的选项。</p></div>
+            </article>
+            <article class="intro-point">
+              <span class="intro-point__no">02</span>
+              <div><h3>主系 × 辅系，形状比标签重要</h3><p>最终会得到一份合计 100% 的十二系光谱。先看形状，再看名字。</p></div>
+            </article>
+            <article class="intro-point">
+              <span class="intro-point__no">03</span>
+              <div><h3>一份可以慢慢读的说明书</h3><p>你的渴望、表达、被误解的地方、盲点与提醒，都会逐条写清楚。</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-atlas" id="atlas" aria-labelledby="atlas-title">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <div>
+              <p class="eyebrow">THE ATLAS / 十二系图鉴</p>
+              <h2 class="display-title" id="atlas-title">十二种，<em>把心放在爱里的方式。</em></h2>
+            </div>
+            <p class="section-head__note">没有高低，也没有更好的那一种。点开任意一系，看看它的渴望、丰厚与盲点。</p>
+          </div>
+          <div class="atlas-grid" id="atlas-grid"></div>
+          <p class="atlas-foot">图鉴文案为本站独立创作 · 类型名称来自公开网络流行内容</p>
+        </div>
+      </section>
+
+      <section class="home-method" id="method" aria-labelledby="method-title">
+        <div class="container method-layout">
+          <div class="method-copy">
+            <p class="eyebrow eyebrow--light">HOW IT WORKS / 测试说明</p>
+            <h2 class="display-title display-title--light" id="method-title">一个答案，<br><em>加两笔重量。</em></h2>
+            <p>每个选项都会同时指向两种倾向：给它「主系」加 2 分，给「辅系」加 1 分。24 题之后，把每系的得分除以它自己的满分，再把归一化后的分数折成 100%。</p>
+            <button class="button button--light" type="button" data-open-dialog="about-dialog">完整方法、来源与边界 <span aria-hidden="true">↗</span></button>
+          </div>
+          <ol class="method-steps">
+            <li><span class="method-steps__no">01</span><div><h3>选择，而非诊断</h3><p>凭直觉作答。这里记录的是偏好，不是能力，更不是心理疾病。</p></div></li>
+            <li><span class="method-steps__no">02</span><div><h3>归一化，而非比原始分</h3><p>每系可达的满分不同，所以先除以各自的满分，再比较倾向的强弱。</p></div></li>
+            <li><span class="method-steps__no">03</span><div><h3>一张 100% 的光谱</h3><p>主系是你的底色，辅系是第二股常伴的力量。它们是描述，不是排名，也不该成为新的枷锁。</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="home-closing" aria-labelledby="closing-title">
+        <div class="container home-closing__inner">
+          <div class="closing-dots" id="closing-dots" aria-hidden="true"></div>
+          <p class="eyebrow">ONE LAST THING</p>
+          <h2 class="display-title display-title--center" id="closing-title">爱没有标准答案，<br><em>但你有迹可循。</em></h2>
+          <a class="button button--ink button--lg" id="closing-cta" href="#quiz" data-home-cta>
+            <span class="cta-label">开始测试</span><span class="button__arrow" aria-hidden="true">→</span>
+          </a>
+          <p class="home-closing__note">约 4 分钟 · 答案只保存在你的浏览器</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- ─────────────────────────── 测试 ─────────────────────────── -->
+    <section class="view view-quiz" id="quiz" data-view="quiz" aria-labelledby="quiz-title" hidden>
+      <div class="container quiz-shell">
+        <aside class="quiz-side" aria-label="测试进度与章节">
+          <p class="eyebrow">FIELD NOTES / 亲密关系观察记录</p>
+          <h1 class="quiz-side__title" id="quiz-title">把喜欢，<br>拆成 <em>24 个瞬间</em>。</h1>
+          <p class="quiz-side__intro">凭第一反应选，不用斟酌措辞。没有标准答案，也没有对你评分的考官。</p>
+          <ol class="chapter-list" id="chapter-list"></ol>
+          <div class="quiz-side__bottom">
+            <p class="quiz-side__count"><strong id="quiz-count">0</strong><span> / 24 已记录</span></p>
+            <a class="quiz-exit" href="#home">先离开，稍后继续 <span aria-hidden="true">↗</span></a>
+          </div>
+        </aside>
+
+        <div class="quiz-panel">
+          <div class="quiz-panel__chrome">
+            <span id="quiz-position">问题 01 / 24</span>
+            <span id="quiz-chapter-label">01 靠近</span>
+          </div>
+          <div class="quiz-progress" id="quiz-progress" role="progressbar" aria-label="测试完成进度" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0">
+            <span id="quiz-progress-fill"></span>
+          </div>
+
+          <div class="quiz-body" id="quiz-body">
+            <div class="question-meta">
+              <span id="question-no">Q01</span><span aria-hidden="true">—</span><span id="question-chapter">靠近 / 01</span>
+            </div>
+            <h2 class="question-prompt" id="question-prompt" tabindex="-1"></h2>
+            <div class="option-list" id="option-list" role="radiogroup" aria-labelledby="question-prompt"></div>
+            <div class="quiz-actions">
+              <button class="quiz-nav" id="quiz-prev" type="button"><span aria-hidden="true">←</span> 上一题</button>
+              <p class="quiz-hint" aria-hidden="true"><kbd>1</kbd>–<kbd>4</kbd> 选择 <span>·</span> <kbd>←</kbd> <kbd>→</kbd> 翻页</p>
+              <button class="button button--ink" id="quiz-next" type="button"><span>下一题</span><span aria-hidden="true">→</span></button>
+            </div>
+            <p class="sr-only" id="quiz-announcer" aria-live="polite"></p>
+          </div>
+
+          <div class="quiz-complete" id="quiz-complete" hidden>
+            <p class="eyebrow">RECORD COMPLETE / 记录完成</p>
+            <span class="quiz-complete__mark" aria-hidden="true">✦</span>
+            <h2>24 个瞬间，都记下了。</h2>
+            <p>你的十二系情感星图已经生成。接下来，看看你的主色、辅色，还有完整的十二系光谱。</p>
+            <div class="quiz-complete__actions">
+              <button class="button button--ink" id="quiz-view-result" type="button">查看我的结果 <span aria-hidden="true">→</span></button>
+              <button class="text-link text-link--muted" id="quiz-redo" type="button">重新答一次</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── 结果 ─────────────────────────── -->
+    <section class="view view-result" id="result" data-view="result" aria-labelledby="result-heading" hidden>
+      <div class="container" id="result-root"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="eyebrow">TWELVE EMOTIONAL ARCHETYPES</p>
+        <h2>十二系情感人设测试</h2>
+        <p>一份关于「你在爱里如何反应」的独立趣味测试。所有题目与解读均为原创重写。</p>
+        <a class="footer-link" href="https://github.com/ucaszjw/twelve-persona" target="_blank" rel="noopener noreferrer">GitHub 源代码 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="footer-col">
+        <h3>EXPLORE</h3>
+        <button type="button" data-jump="atlas">十二系图鉴</button>
+        <button type="button" data-jump="method">测试说明</button>
+        <a href="#quiz">开始测试</a>
+      </div>
+      <div class="footer-col">
+        <h3>ABOUT</h3>
+        <button type="button" data-open-dialog="about-dialog">来源与边界</button>
+        <button type="button" data-open-dialog="about-dialog">计分方法</button>
+        <span class="footer-col__static">无服务器 · 无账号 · 无埋点</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 十二系情感人设测试 · 独立重制版</p>
+      <p>概念与类型名称来自公开网络资料；题目、计分、视觉与文案均为独立原创。仅供娱乐与自我观察，不构成心理测评或建议。</p>
+    </div>
+  </footer>
+
+  <dialog class="modal about-dialog" id="about-dialog" aria-labelledby="about-title">
+    <div class="modal__sheet about-dialog__sheet">
+      <button class="modal__close" type="button" data-close-dialog aria-label="关闭来源与边界">×</button>
+      <div class="about-dialog__scroll">
+        <p class="eyebrow">ABOUT THIS TEST / 关于这份测试</p>
+        <h2 id="about-title">来源、方法与边界</h2>
+        <div class="prose">
+          <p>「十二系情感人设测试」是 2026 年末在社交平台上流行起来的一组趣味人格标签：重力、浮力、电波、深海、月光、地雷、郁娇、傲沉、清醒、守护、依赖、轻浮。公开报道显示，它没有可考的统一官方版本：较早流传的是 20 道题的版本，之后又出现 32 道题的「升级版」及各种变体。</p>
+          <p>本站没有转载任何一版的题目、选项或原文案。24 道情景题、计分规则、十二系解读与视觉均为独立创作；类型名称，以及「主系 + 辅系 + 百分比光谱」的呈现方式，来自公开网络资料。你可以把它当作对这股流行的一次认真重述，而不是任何意义上的「原版」。</p>
+
+          <h3>它是这样算出来的</h3>
+          <p>每个选项标有一个主系（+2 分）与一个辅系（+1 分）。答完 24 题后，每系先除以自己的理论最高分，得到 0–1 的归一化倾向；再按最大余数法折合为合计 100% 的整数占比。占比最高的是主系，第二名是辅系；并列时依主系命中次数与固定顺序排列。条形图与雷达图以最高项为满格，仅用于看形状，绝对占比以数字为准。</p>
+          <p>结果为娱乐与自我观察而写，不是心理测量工具，也不应被用于诊断、招聘、择偶筛选或任何高风险决定。若你正长期被关系问题困扰，请寻求合格的心理咨询或医疗帮助。</p>
+
+          <h3>公开资料来源</h3>
+          <ul class="source-list">
+            <li><a href="https://m.sohu.com/coo/zmtq/1112874528_100024718" target="_blank" rel="noopener noreferrer">新周刊《“重力系才是完美恋人”，新流行的人格测试让恋爱都有鄙视链了？》</a>（2026-12-10，搜狐转载）</li>
+            <li><a href="https://www.9game.cn/news/12250225.html" target="_blank" rel="noopener noreferrer">九游《十二系情感人格测试链接介绍》</a>（2026-12-04）</li>
+            <li><a href="https://www.sina.cn/news/detail/5373226079492319.html" target="_blank" rel="noopener noreferrer">新浪新闻相关页面</a>（32 题 V2 版）</li>
+            <li><a href="https://e.chameiwang.com/special/twelve.html" target="_blank" rel="noopener noreferrer">e.chameiwang.com 上的专题页</a>（网友版本观察，非官方）</li>
+          </ul>
+          <p class="prose__small">以上链接为 2026 年 12 月 19 日检索到的公开页面，仅作背景资料；外部内容可能变化，与本站无关联。</p>
+
+          <h3>隐私</h3>
+          <p>没有账号，没有服务器，没有统计或追踪。作答只写入当前浏览器的 localStorage；分享链接以 8 位字符编码你的 24 个选择，不含任何身份信息。清除浏览器数据即可完全移除记录。</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal type-dialog" id="type-dialog" aria-labelledby="type-dialog-title"></dialog>
+
+  <dialog class="modal confirm-dialog" id="confirm-dialog" aria-labelledby="confirm-title">
+    <form class="modal__sheet confirm-dialog__sheet" method="dialog">
+      <p class="eyebrow">START OVER / 重新开始</p>
+      <h2 id="confirm-title">把这一页翻过去？</h2>
+      <p id="confirm-copy">重新开始会清空现在保存的答案与结果，无法恢复。</p>
+      <div class="confirm-dialog__actions">
+        <button class="button button--ghost" value="cancel">先不</button>
+        <button class="button button--ink" value="confirm">从头开始 <span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

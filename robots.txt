@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ucaszjw.github.io/twelve-persona/sitemap.xml
